@@ -1,0 +1,9 @@
+{
+  "generic_name": "Sodium Chloride (Nasal Saline)",
+  "therapeutic_class": "Nasal Preparations",
+  "dosage_guidance": "",
+  "source_name": "DRAP Pharmaceutical Product Price Index",
+  "source_url": "https://e.dra.gov.pk/public/price",
+  "example_registration_numbers": ["118095", "060628"],
+  "verification_status": "source-listed"
+}
